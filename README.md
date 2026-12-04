@@ -39,6 +39,7 @@ const AboutMe : any = {
 - [Mati Ketimpa state dan useEffect: How to Use It in a Better Way](https://wahyuivan.medium.com/mati-ketimpa-state-dan-useeffect-how-to-use-it-in-a-better-way-f10261407a83)
 
 [![An image of @whyu9's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/whyu9)](https://holopin.io/@whyu9)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Whyu9-9&theme=0)](https://git-wrapped.com/profiles/Whyu9-9)
 ---
 <picture>
   <source
