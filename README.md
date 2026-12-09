@@ -7,7 +7,6 @@
 <p>I'm passionate about sharing knowledge and building great software. Connect with me through the links below!</p>
 
 ### 📫 Connect with me
-[![Youtube: Wahyu Ivan](https://img.shields.io/youtube/channel/subscribers/UCxc8dgcM1mBNnv9OIpuyL7w?label=Youtube%3A%20Wahyu%20Ivan)](https://www.youtube.com/@wahyuivan9)
 [![Twitter: @ivanwahyu195](https://img.shields.io/twitter/follow/ivanwahyu195?style=social)](https://twitter.com/ivanwahyu195)
 [![Instagram: @why.u9](https://img.shields.io/badge/Instagram-%40why.u9-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/why.u9)
 
